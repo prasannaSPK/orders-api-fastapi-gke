@@ -1,7 +1,3 @@
-# orders-api-fastapi-gke
-This learning project takes a small Orders API from a laptop to the cloud. It is built with FastAPI, stores data in PostgreSQL and runs on Docker, a local kind cluster and Google Kubernetes Engine. It covers health checks, rolling updates, scaling, database replication and troubleshooting.
-
-
 # Orders API: FastAPI, PostgreSQL, Docker and GKE
 
 A learning project: a REST API that creates and fetches orders, taken from my laptop to Google Kubernetes Engine.
