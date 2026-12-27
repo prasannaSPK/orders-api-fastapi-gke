@@ -49,7 +49,41 @@ CI/CD with GitHub Actions
 
 
 
+##list of GCP commands used 
 
+# Install (Mac)
+brew install --cask gcloud-cli
+gcloud --version
+
+# Sign in and select the project
+gcloud auth login
+gcloud projects list
+gcloud config set project project-0e437bf2-73f1-430c-b6a
+gcloud config get-value project
+gcloud config list
+PROJECT=$(gcloud config get-value project)
+gcloud billing projects describe $PROJECT
+
+# Enable services
+gcloud services enable artifactregistry.googleapis.com container.googleapis.com
+
+# Artifact Registry
+gcloud artifacts repositories create apps --repository-format=docker --location=us-central1
+gcloud auth configure-docker us-central1-docker.pkg.dev
+gcloud artifacts docker images list us-central1-docker.pkg.dev/$PROJECT/apps --include-tags
+
+# GKE
+gcloud components install gke-gcloud-auth-plugin
+gcloud container clusters create-auto lab --region=us-central1
+gcloud container clusters list
+gcloud container clusters get-credentials lab --region=us-central1
+gcloud container clusters delete lab --region=us-central1
+
+# Fix: let the cluster read images (only if you got 403)
+NUMBER=$(gcloud projects describe $PROJECT --format='value(projectNumber)')
+gcloud projects add-iam-policy-binding $PROJECT \
+  --member=serviceAccount:$NUMBER-compute@developer.gserviceaccount.com \
+  --role=roles/artifactregistry.reader
 
 
 
