@@ -2,6 +2,10 @@
 
 A learning project: a REST API that creates and fetches orders, taken from my laptop to Google Kubernetes Engine.
 
+
+<img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/62044300-6f3f-4523-8338-b3b4f72a015a" />
+
+
 ## Tech stack
 Python, FastAPI, PostgreSQL, Docker, Docker Compose, Kubernetes (kind and GKE), CloudNativePG, Google Artifact Registry
 
