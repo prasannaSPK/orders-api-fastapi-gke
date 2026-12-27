@@ -45,6 +45,11 @@ CI/CD with GitHub Actions
 
 <img width="3360" height="1458" alt="image" src="https://github.com/user-attachments/assets/a3253671-fb59-4227-bfbb-69d5a874004f" />
 
+<img width="2608" height="212" alt="image" src="https://github.com/user-attachments/assets/b421d83b-126d-48b6-bd3d-44442cb91b74" />
+
+
+
+
 
 
 
