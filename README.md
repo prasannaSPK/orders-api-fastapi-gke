@@ -34,8 +34,24 @@ Open http://localhost:8000/docs, and stop with `docker compose down`.
 ## Next steps
 CI/CD with GitHub Actions
 
-##proof we are on GKE ::
+## proof we are on GKE ::
 <img width="2124" height="1068" alt="image" src="https://github.com/user-attachments/assets/c31e0727-a4da-429c-b740-e3ebc1b35442" />
+
+<img width="3360" height="1728" alt="image" src="https://github.com/user-attachments/assets/f93725e5-5ef0-49f8-be13-4f94bb7feaf9" />
+
+<img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/a2b6f1c6-c5bc-4bf5-a8d5-2b301d062484" />
+
+<img width="1662" height="2082" alt="image" src="https://github.com/user-attachments/assets/65474cf2-7c2e-4d6b-a19a-5fec762b1679" />
+
+<img width="3360" height="1458" alt="image" src="https://github.com/user-attachments/assets/a3253671-fb59-4227-bfbb-69d5a874004f" />
+
+
+
+
+
+
+
+
 
 
 
